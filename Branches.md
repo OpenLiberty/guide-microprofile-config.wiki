@@ -11,6 +11,6 @@ Guide and code base at the MicroProfile 1.3 level
 Guide and code base for using single pane style.
 It is for backup purpose.
 
-### multipane, multipane-1
+### multipane
 Guide and code base for multipane development.
 Please do not use them.
